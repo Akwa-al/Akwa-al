@@ -13,7 +13,7 @@ Most of what I make starts as a question I couldn't stop asking. The answer usua
 ### Stack
 
 **TypeScript** · **Python** · **C++** · **React** · **Next.js**  
-**AI** · **Automation** · **Local Models** · **LLMs**
+**AI** · **Automation** · **Local Models** · **LLMs** . **Lua**
 
 ---
 
