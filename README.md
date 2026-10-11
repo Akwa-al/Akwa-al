@@ -32,11 +32,13 @@ I care most about software that does real work on its own: fewer dashboards, few
 
 ## Now
 
-<p>
-<code>focus&nbsp;&nbsp;</code>&nbsp; AI that takes actions, not just suggestions<br/>
-<code>mode&nbsp;&nbsp;&nbsp;</code>&nbsp; Prototyping fast, rebuilding carefully<br/>
-<code>open&nbsp;to</code>&nbsp; Collaborations, weird ideas, code review with opinions
-</p>
+<div align="center">
+<table>
+<tr><td align="right"><small>FOCUS</small></td><td>AI that takes actions, not just suggestions</td></tr>
+<tr><td align="right"><small>MODE</small></td><td>Prototyping fast, rebuilding carefully</td></tr>
+<tr><td align="right"><small>OPEN&nbsp;TO</small></td><td>Collaborations, weird ideas, code review with opinions</td></tr>
+</table>
+</div>
 
 ## Stack
 
