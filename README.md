@@ -75,18 +75,54 @@ status = {
 
 ## How I build
 
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=60&section=header&text=the%20loop&fontSize=22&fontColor=58A6FF&fontAlignY=60&animation=twinkling" />
+</div>
+
 ```mermaid
 flowchart LR
-    A([idea appears]) --> B[prototype in a few hours]
-    B --> C{it breaks}
-    C -->|interesting way| D[find out exactly why]
-    D --> E[rebuild with that baked in]
-    E --> F([ship])
-    F -.already thinking.-> A
-    style A fill:#161B22,stroke:#58A6FF,color:#fff
-    style F fill:#161B22,stroke:#3FB950,color:#fff
-    style C fill:#161B22,stroke:#D29922,color:#fff
+    I([💡 idea]) --> P[⚡ prototype<br/>in a few hours]
+    P --> B{💥 it breaks}
+    B -->|the interesting way| W[🔍 find out exactly why]
+    W --> R[🔧 rebuild with<br/>that baked in]
+    R --> S([🚀 ship])
+    S -. "already thinking about the next one" .-> I
+
+    classDef idea fill:#0D1117,stroke:#58A6FF,stroke-width:2px,color:#C9D1D9
+    classDef work fill:#161B22,stroke:#30363D,color:#C9D1D9
+    classDef break fill:#161B22,stroke:#D29922,stroke-width:2px,color:#E3B341
+    classDef ship fill:#0D1117,stroke:#3FB950,stroke-width:2px,color:#3FB950
+    class I idea
+    class P,W,R work
+    class B break
+    class S ship
 ```
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+**Break it on purpose**
+
+Push a prototype until it fails. The failure tells you more than the happy path does.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+**Standard first, then why**
+
+Conventional approaches usually exist for a reason. I learn that reason after trying something else first.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+**Ship the rough version**
+
+A working thing you can poke at beats a perfect plan. Polish comes after the second iteration.
+
+</td>
+</tr>
+</table>
 
 I build to find out what actually works. The standard approach usually exists for a reason, and I usually learn that reason *after* trying something else first.
 
