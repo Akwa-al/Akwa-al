@@ -1,50 +1,79 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=34&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=I+build+things+that+shouldn't+work;...until+they+do." alt="Akwa" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:58A6FF&height=200&section=header&text=Akwa&fontSize=72&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=builder%20of%20small%20stubborn%20things&descAlignY=60&descSize=20&descColor=C9D1D9" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+things+that+shouldn't+work;...until+they+do.;Python+%2B+LLMs+%2B+too+much+coffee." alt="typing intro" />
 
 <br/>
 
-<em>Most of what I make starts as a question I couldn't stop asking.</em><br/>
-<em>The answer usually involves something running at 2am that I'm mildly surprised actually runs.</em>
-
-<br/><br/>
-
-<a href="#stack"><img src="https://img.shields.io/badge/-what_i_use-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" /></a>
-<a href="#how-i-build"><img src="https://img.shields.io/badge/-how_i_build-161B22?style=for-the-badge&logo=target&logoColor=58A6FF" /></a>
-<a href="#repos"><img src="https://img.shields.io/badge/-what's_here-161B22?style=for-the-badge&logo=git&logoColor=58A6FF" /></a>
+<a href="#now"><img src="https://img.shields.io/badge/now-building-58A6FF?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="#stack"><img src="https://img.shields.io/badge/stack-python_%2F_ts_%2F_llms-3FB950?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="#how"><img src="https://img.shields.io/badge/method-break_it_on_purpose-D29922?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="#repos"><img src="https://img.shields.io/badge/repos-see_whats_here-A371F7?style=for-the-badge&labelColor=0D1117" /></a>
 
 </div>
 
----
+<br/>
 
-### <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> Current obsessions
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> **AI that does real things autonomously.** Automation that replaces entire workflows.
-> And whatever I'm halfway through right now that doesn't have a name yet.
+#### Who I am
 
----
+Most of what I make starts as a question I couldn't stop asking. The answer usually involves something running at 2am that I'm mildly surprised actually runs.
 
-<h3 id="stack">Stack</h3>
+I care most about software that does real work on its own: fewer dashboards, fewer manual steps, more things that just happen.
+
+</td>
+<td width="50%" valign="top">
+
+#### What I'm chasing
+
+- **Autonomous agents** that finish a job, not just answer a prompt
+- **Workflows** that quietly replace the tedious parts of a day
+- **Local models** that run on my own machine, no API key required
+- Whatever I'm halfway through right now that doesn't have a name yet
+
+</td>
+</tr>
+</table>
+
+<a id="now"></a>
+
+## Now
+
+```python
+status = {
+    "focus": "AI that takes actions, not just suggestions",
+    "mode": "prototyping fast, rebuilding carefully",
+    "open_to": ["collabs", "weird ideas", "code review with opinions"],
+}
+```
+
+<a id="stack"></a>
+
+## Stack
 
 <p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
-</p>
-<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
 </p>
 <p>
 <img src="https://img.shields.io/badge/LLMs-FF6F61?style=flat-square&logo=openai&logoColor=white" />
 <img src="https://img.shields.io/badge/Local_Models-412991?style=flat-square&logo=ollama&logoColor=white" />
 <img src="https://img.shields.io/badge/Automation-0A66C2?style=flat-square&logo=zapier&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
 </p>
 
----
+<a id="how"></a>
 
-<h3 id="how-i-build">How I build</h3>
+## How I build
 
 ```mermaid
 flowchart LR
@@ -59,36 +88,32 @@ flowchart LR
     style C fill:#161B22,stroke:#D29922,color:#fff
 ```
 
-I build things to find out what actually works.
-The standard approach exists for a reason. I usually find out why *after* trying something else first.
+I build to find out what actually works. The standard approach usually exists for a reason, and I usually learn that reason *after* trying something else first.
 
----
+<a id="repos"></a>
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akwa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akwa&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akwa&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=58A6FF&ring=3FB950&fire=D29922&currStreakLabel=58A6FF" />
-
-</div>
-
----
-
-<h3 id="repos">Repos</h3>
+## Repos
 
 Most of what's here is mid-experiment, actively evolving, or something I built because nothing else did exactly what I needed.
 
 > Not everything is finished. **Some of it is better than it looks.** Some of it is exactly as rough as it looks.
 
----
-
 <div align="center">
 
-<sub><i>Still in the middle of something.</i></sub>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Akwa&style=flat-square&color=58A6FF&label=currently+watching" />
+<sub><i>still in the middle of something</i></sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Akwa&style=flat-square&color=58A6FF&label=profile+views" />
+
+<br/><br/>
+
+<sub>if something here looks interesting, open an issue. I answer most of them.</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:161B22,100:0D1117&height=110&section=footer" />
 
 </div>
