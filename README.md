@@ -63,6 +63,12 @@ I care most about software that does real work on its own: fewer dashboards, few
 
 ## How I build
 
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=70&section=header&text=idea%20%E2%86%92%20prototype%20%E2%86%92%20break%20%E2%86%92%20rebuild%20%E2%86%92%20ship&fontSize=20&fontColor=58A6FF&fontAlignY=60&animation=twinkling" alt="Workflow: idea, prototype, break, rebuild, ship" />
+
+</div>
+
 ```mermaid
 flowchart LR
     I([idea]) --> P[prototype in a few hours]
