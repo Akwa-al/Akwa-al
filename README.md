@@ -30,17 +30,13 @@ I care most about software that does real work on its own: fewer dashboards, few
 - **Local models** running on my own machine
 - Whatever I'm halfway through right now that doesn't have a name yet
 
-<a id="now"></a>
-
 ## Now
 
-| | |
-|---|---|
-| **Focus** | AI that takes actions, not just suggestions |
-| **Mode** | Prototyping fast, rebuilding carefully |
-| **Open to** | Collaborations, weird ideas, code review with opinions |
-
-<a id="stack"></a>
+<p>
+<code>focus&nbsp;&nbsp;</code>&nbsp; AI that takes actions, not just suggestions<br/>
+<code>mode&nbsp;&nbsp;&nbsp;</code>&nbsp; Prototyping fast, rebuilding carefully<br/>
+<code>open&nbsp;to</code>&nbsp; Collaborations, weird ideas, code review with opinions
+</p>
 
 ## Stack
 
